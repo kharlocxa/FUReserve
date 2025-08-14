@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "FUReserve",
+    "slug": "FUReserve",
+    "version": "1.0.0",
+    "scheme": "FUReserve",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fureserve.app"
+    },
+    "android": {
+      "package": "com.fureserve.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5166570e-93e4-4841-a9ce-670f51e1809a"
+      }
+    }
+  }
+}
